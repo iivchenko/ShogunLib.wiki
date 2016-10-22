@@ -1,7 +1,6 @@
 [Home](https://github.com/iivchenko/ShogunLib/wiki)
 
 Memos:
-* [License](https://github.com/iivchenko/ShogunLib/wiki/License)
 
 Retrospective:
 * [Memo](https://github.com/iivchenko/ShogunLib/wiki/Retrospective-memo)
