@@ -1,1 +1,0 @@
-Home page of the ShogunLib wiki. The documentation contains useful information for its clients and developers.
