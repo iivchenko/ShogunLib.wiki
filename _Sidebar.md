@@ -4,6 +4,8 @@ Samples:
 * [Validate](https://github.com/iivchenko/ShogunLib/wiki/Validate)
 * [Events](https://github.com/iivchenko/ShogunLib/wiki/Events)
 * [LINQ](https://github.com/iivchenko/ShogunLib/wiki/LINQ)
+  * [Enumerable](https://github.com/iivchenko/ShogunLib/wiki/Enumerable)
+  * [Collection](https://github.com/iivchenko/ShogunLib/wiki/Collection)
 * [Utilities](https://github.com/iivchenko/ShogunLib/wiki/Utilities)
 * [Maybe](https://github.com/iivchenko/ShogunLib/wiki/Maybe)
 * [Units](https://github.com/iivchenko/ShogunLib/wiki/Units)
