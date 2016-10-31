@@ -11,6 +11,7 @@ Samples:
 * [Units](https://github.com/iivchenko/ShogunLib/wiki/Units)
 
 Memos:
+* [Add new item](https://github.com/iivchenko/ShogunLib/wiki/Add-New-Item)
 
 Retrospective:
 * [Memo](https://github.com/iivchenko/ShogunLib/wiki/Retrospective-memo)
