@@ -14,6 +14,7 @@ Samples:
 
 Memos:
 * [Add/Change Item](https://github.com/iivchenko/ShogunLib/wiki/Add-Change-Item)
+* [Release issue](https://github.com/iivchenko/ShogunLib/wiki/Release-Issue)
 
 Retrospective:
 * [Memo](https://github.com/iivchenko/ShogunLib/wiki/Retrospective-memo)
